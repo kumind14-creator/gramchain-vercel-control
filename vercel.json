@@ -1,0 +1,12 @@
+{
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/speaking-test", "destination": "/speaking-test.html" }
+  ],
+  "functions": {
+    "api/**/*.js": {
+      "includeFiles": "data/**",
+      "maxDuration": 30
+    }
+  }
+}

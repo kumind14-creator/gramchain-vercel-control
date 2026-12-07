@@ -1,0 +1,16 @@
+{
+  "name": "korean-grammar-trainer",
+  "version": "2.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node test/handlers.test.js",
+    "export": "node scripts/export.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "firebase-admin": "^13.0.0"
+  }
+}
